@@ -1,7 +1,7 @@
 {
   "source": "EDTools Hotspots public HTML (community data)",
   "sourceUrl": "https://edtools.cc/hotspot",
-  "updatedAt": "2026-11-30T16:57:38.461620+00:00",
+  "updatedAt": "2026-12-07T17:03:37.218453+00:00",
   "rows": [
     {
       "mineral": "Platinum",
@@ -212,7 +212,7 @@
     },
     {
       "mineral": "Platinum",
-      "system": "Omicron Capricorni B * ovrOverlap in system: B1 ring A (CMDR Nexdemise)",
+      "system": "Omicron Capricorni B *",
       "ring": "B 1 A RingMonazite:6 Painite:2 Platinum:4 Rhodplumsite:1 Serendibite:3",
       "type": "Metallic",
       "hotspots": 4,
@@ -959,7 +959,7 @@
     },
     {
       "mineral": "Painite",
-      "system": "GCRV 1568 * ovrOverlap in system: AB1 ring A (/u/red_yvonne)",
+      "system": "GCRV 1568 *",
       "ring": "AB 1 A RingMonazite:2 Painite:9 Platinum:2 Rhodplumsite:7 Serendibite:5",
       "type": "Metallic",
       "hotspots": 9,
@@ -995,7 +995,7 @@
     },
     {
       "mineral": "Painite",
-      "system": "Hyades Sector DB-X d1-112 * ovrOverlap in system: 2 ring A (/u/xomm)",
+      "system": "Hyades Sector DB-X d1-112 *",
       "ring": "2 A RingMonazite:2 Painite:5 Platinum:3 Rhodplumsite:2 Serendibite:3",
       "type": "Metallic",
       "hotspots": 5,
